@@ -1,3 +1,5 @@
+
+
 # LawGPT - AI-Powered Legal Assistant
 
 
@@ -29,6 +31,14 @@ cd lawgpt
 pnpm install
 
 pnpm run dev
+```
+
+Before running the application, create a `.env.local` file in the root directory and configure the required environment variables:
+```env
+DATABASE_URL=your_neon_database_url
+NEXT_PUBLIC_GOOGLE_API_KEY=your_gemini_api_key
+NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=your_clerk_publishable_key
+CLERK_SECRET_KEY=your_clerk_secret_key
 ```
 
 ## RAG Implementation (Retrieval-Augmented Generation)
